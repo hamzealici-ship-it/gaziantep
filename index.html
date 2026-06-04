@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="nav">
+    <nav>
+        <h1>Gaziantep</h1>
+    
+        <ul id="menu">
+            <li><a href="#home">Ana Sayfa</a></li>
+            <li><a href="#foods">Yemekler</a></li>
+            <li><a href="#places">Yerler</a></li>
+            <li><a href="#gallery">Galeri</a></li>
+            <li><a href="#contact">İletişim</a></li>
+        </ul>
+
+        <div class="nav-icon">
+            <button class="mode-btn" onclick="darkMode()">
+                <i id="icon" class="fa-solid fa-moon"></i>
+            </button>
+
+            <div class="login">
+                <button class="login-btn" onclick="openModal()">
+                    <span>Login</span>
+                </button>
+            </div>
+
+            <div class="menu-btn" onclick="menuToggle()">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+</div>
+
+    <header id="home">
+        <div class="overlay">
+            <h2>Gaziantep'e Hoş Geldiniz</h2>
+            <p>Yemek, Kültür ve Tarih Şehri</p>
+            <button><a href="https://tr.wikipedia.org/wiki/Gaziantep">Daha Fazlasını Keşfet</a></button>
+        </div>
+    </header>
+
+            <section class="about">
+            <div  class="about-text">
+                <h2>Gaziantep Hakkında</h2>
+
+                <p>
+                    Gaziantep, Türkiye'nin en güzel ve en özel şehirlerinden biridir.
+                    Tarihi zenginliği, eşsiz kültürü ve dünyaca ünlü yemekleri ile tanınır.
+                    Özellikle baklava, kebap ve geleneksel Antep mutfağı sayesinde
+                    her yıl milyonlarca turistin ilgisini çekmektedir.
+
+                    Şehir aynı zamanda tarihi kaleleri, müzeleri ve eski çarşılarıyla
+                    dikkat çeker. İnsanları misafirperver ve samimidir.
+                    Gaziantep, hem modern yaşamı hem de geleneksel kültürü bir arada sunan
+                    önemli bir kültür şehridir.
+                </p>
+            </div>
+
+            <img class="img" src="img(1).webp" alt="Gaziantep">
+    </section>
+
+ <div class="hiddin">
+    <section class="foods" id="foods">
+        <h2 class="title">Ünlü Yemekler</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <img src="img(2).png">
+
+                    <h3>Baklava</h3>
+
+                    <p>
+                        Gaziantep'in dünyaca ünlü tatlısıdır.
+                        İncecik hamurların arasına bol Antep fıstığı eklenerek hazırlanır.
+                        Üzerine şerbet dökülür ve sıcak servis edilir.
+                        Türkiye'nin en sevilen tatlılarından biridir.
+                    </p>
+                </div>
+
+
+
+                <div class="card">
+                    <img src="img(3).jpg">
+
+                    <h3>Ali Nazik Kebabı</h3>
+
+                    <p>
+                        Közlenmiş patlıcan, yoğurt ve özel baharatlarla hazırlanır.
+                        Üzerine yumuşak ve lezzetli kebap eti eklenir.
+                        Gaziantep mutfağının en meşhur yemeklerinden biridir.
+                    </p>
+                </div>
+
+
+
+                <div class="card">
+                    <img src="img(4).webp">
+
+                    <h3>Beyran Çorbası</h3>
+
+                    <p>
+                        Pirinç, et, sarımsak ve acı baharatlarla yapılan geleneksel bir çorbadır.
+                        Özellikle sabah kahvaltısında tüketilir.
+                        Sıcak, acılı ve oldukça doyurucu bir Gaziantep yemeğidir.
+                    </p>
+                </div>
+
+
+                <div class="card">
+                    <img src="img(5).webp">
+
+                    <h3>Yuvarlama Çorbası</h3>
+
+                    <p>
+                        Yuvarlama çorbası, Gaziantep'in en geleneksel ve özel yemeklerinden biridir.
+                        Küçük köfteler, nohut, yoğurt ve pirinç ile hazırlanır.
+                        Özellikle bayramlarda ve özel günlerde sıkça yapılır.
+
+                        Yoğurtlu terbiyesi sayesinde yumuşak ve lezzetli bir tada sahiptir.
+                        Gaziantep mutfağının en emek isteyen yemeklerinden biri olarak bilinir.
+                    </p>
+
+                </div>   
+                
+
+                <div class="card">
+                    <img src="img(6).jpg">
+
+                    <h3>Nohut Dürümü</h3>
+
+                    <p>
+                        Nohut dürümü, Gaziantep'in en meşhur sokak lezzetlerinden biridir.
+                        Haşlanmış nohut; kimyon, pul biber ve özel baharatlarla karıştırılır.
+                        Daha sonra ince lavaş ekmeğinin içine konularak dürüm yapılır.
+
+                        Özellikle sabah saatlerinde çok tüketilir.
+                        Hem ekonomik hem de doyurucu bir yemektir.
+                        Gaziantep halkı tarafından oldukça sevilen geleneksel lezzetlerden biridir.
+                    </p>
+
+                </div>
+
+
+                <div class="card">
+                    <img src="img(7).jpg">
+
+                    <h3>Katmer</h3>
+
+                    <p>
+                        Katmer, Gaziantep'in en ünlü tatlılarından biridir.
+                        İnce açılan hamurun içine Antep fıstığı, kaymak ve şeker eklenerek hazırlanır.
+                        Daha sonra taş fırında pişirilir ve sıcak servis edilir.
+
+                        Dışı çıtır, içi ise yumuşak ve tatlıdır.
+                        Özellikle kahvaltıda ve özel günlerde sıkça tüketilir.
+                        Gaziantep mutfağının en sevilen geleneksel lezzetlerinden biridir.
+                    </p>
+
+                </div>
+                </div>
+            </div>
+    </section>
+    </div>
+
+    <div class="hiddin">
+            <section class="places" id="places">
+            <h2 class="title">Turistik Yerler</h2>
+
+            <div class="cards">
+
+                <div class="card">
+                    <img src="img(8).jpg">
+                    <h3>Zeugma Mozaik Müzesi</h3>
+
+                    <p>
+                        Zeugma Mozaik Müzesi, Gaziantep'in en önemli tarihi ve turistik yerlerinden biridir.
+                        Dünyanın en büyük mozaik müzelerinden biri olarak bilinir.
+
+                        Müze içerisinde Roma dönemine ait çok değerli mozaikler,
+                        tarihi eserler ve sanat çalışmaları bulunmaktadır.
+                        Özellikle “Çingene Kızı” mozaiği müzenin en ünlü eseridir.
+
+                        Her yıl binlerce yerli ve yabancı turist tarafından ziyaret edilir.
+                        Tarih ve sanat meraklıları için Gaziantep'te mutlaka görülmesi gereken yerlerden biridir.
+                    </p>
+
+                </div>
+
+                <div class="card">
+                    <img src="img(9).jpg">
+                    <h3>Gaziantep Kalesi</h3>
+
+                    <p>
+                        Gaziantep Kalesi, şehrin en önemli tarihi yapılarından biridir.
+                        Şehir merkezinde bulunan kale, yüksek konumu sayesinde
+                        Gaziantep manzarasını izleme imkanı sunar.
+
+                        Kalenin geçmişi Roma dönemine kadar uzanmaktadır.
+                        Tarih boyunca savunma amacıyla kullanılmış ve birçok kez restore edilmiştir.
+
+                        Güçlü taş duvarları, büyük kuleleri ve tarihi atmosferi ile
+                        ziyaretçilerin ilgisini çekmektedir.
+                        Gaziantep'in simgelerinden biri olarak kabul edilir.
+                    </p>
+
+                </div>
+
+                <div class="card">
+                    <img src="img(10).jpg">
+                    <h3>Bakırcılar Çarşısı</h3>
+
+                    <p>
+                        Bakırcılar Çarşısı, Gaziantep'in en tarihi ve en canlı çarşılarından biridir.
+                        Burada geleneksel bakır işlemeciliği yapan ustalar bulunmaktadır.
+
+                        Çarşı içerisinde el yapımı bakır ürünler,
+                        süs eşyaları, kahve takımları ve hediyelik eşyalar satılmaktadır.
+                        Tarihi taş sokakları ve otantik atmosferi sayesinde
+                        ziyaretçilere geçmişin izlerini hissettirir.
+
+                        Yerli ve yabancı turistlerin en çok ziyaret ettiği yerlerden biridir.
+                        Gaziantep kültürünü ve geleneksel el sanatlarını yakından görmek için
+                        önemli bir turistik noktadır.
+                    </p>
+
+                </div>
+
+
+                <div class="card">
+                    <img src="img(11).jpg">
+                    <h3>Tarihi Gümrük Hanı</h3>
+
+                    <p>
+                        Tarihi Gümrük Hanı, Gaziantep’in en önemli Osmanlı dönemi yapılarından biridir.
+                        19. yüzyılda ticaret ve konaklama amacıyla inşa edilmiştir.
+
+                        Eskiden kervanların konakladığı ve ticaret yaptığı bir merkez olan han,
+                        bugün restore edilerek kafe, restoran ve el sanatları dükkânlarına ev sahipliği yapmaktadır.
+
+                        Taş mimarisi, geniş avlusu ve otantik atmosferi ile ziyaretçilerine
+                        tarihi bir yolculuk hissi yaşatır.
+                        Gaziantep’te kültürü ve tarihi birlikte görmek isteyenler için
+                        mutlaka ziyaret edilmesi gereken yerlerden biridir.
+                    </p>
+
+                </div>
+
+
+                <div class="card">
+                    <img src="img(12).jpg">
+                    <h3>Rumkale</h3>
+
+                    <p>
+                        Rumkale, Gaziantep’in en etkileyici tarihi ve doğal yerlerinden biridir.
+                        Fırat Nehri ile Merzimen Çayı’nın birleştiği yüksek bir kayalık üzerinde yer alır.
+
+                        Tarihi çok eski dönemlere, özellikle Roma ve Orta Çağ’a kadar uzanır.
+                        Bir dönem kale, Hristiyanlık tarihi açısından da önemli bir merkez olmuştur.
+
+                        Bugün Rumkale, hem tarihi kalıntıları hem de muhteşem manzarası ile
+                        turistlerin ilgisini çeker. Tekne turları ile ulaşım sağlanabilen
+                        bu bölge, doğa ve tarih severler için benzersiz bir yerdir.
+                    </p>
+
+                </div>
+
+
+                <div class="card">
+                    <img src="img(13).webp">
+                    <h3>Dülükbaba Mesire Alanı</h3>
+
+                    <p>
+                        Dülükbaba Mesire Alanı, Gaziantep’in en büyük ve en popüler piknik alanlarından biridir.
+                        Şehrin biraz dışında, doğa içinde yer alır ve özellikle hafta sonları çok kalabalık olur.
+
+                        İçerisinde yürüyüş yolları, piknik masaları, çocuk oyun alanları ve geniş ormanlık alanlar bulunur.
+                        Temiz havası ve yeşil doğası sayesinde aileler için ideal bir dinlenme yeridir.
+
+                        Doğa ile iç içe vakit geçirmek, piknik yapmak ve stres atmak isteyenler için
+                        Gaziantep’te en çok tercih edilen yerlerden biridir.
+                    </p>
+
+                </div>
+            </div>
+    </section>
+    </div>
+
+    <div class="gallery-logo" id="gallery">
+        <h2 align="center">Galeri</h2>
+    </div>
+    <section class="gallery">
+
+        <button class="prev" onclick="prevSlide()">❮</button>
+
+        <div class="slider-container">
+            <div class="slider" id="slider">
+
+                <img src="img(14).jpg">
+                <img src="img(15).jpg">
+                <img src="img(4).webp">
+                <img src="img(16).jpg">
+                <img src="img(6).jpg">
+                <img src="img(7).jpg">
+                <img src="img(8).jpg">
+                <img src="img(17).jpg">
+                <img src="img(10).JPG">
+                <img src="img(11).jpg">
+                <img src="img(12).jpg">
+                <img src="img(13).webp">
+
+            </div>
+        </div>
+
+        <button class="next" onclick="nextSlide()">❯</button>
+
+    </section>
+
+
+
+    <div class="hiddin">
+        <div class="contact-logo">
+            <section class="contact" id="contact">
+                <h2 class="title">İletişim</h2>
+                <form>
+                    <input type="text" placeholder="İsim giriniz">
+                    <input type="email" placeholder="Email giriniz">
+                    <textarea placeholder="Messaj giriniz"></textarea>
+                    <button class="send">Mesaj Gönder</button>
+                </form>
+            </section>
+        </div>
+    </div>
+
+    
+        <footer>
+            <p>2026 Gaziantep Gezi Rehberi. Tüm hakları saklıdır.</p>
+
+            <div class="icons">
+                <i class="fa-brands fa-facebook"></i>
+                <i class="fa-brands fa-instagram"></i>
+                <i class="fa-brands fa-youtube"></i>
+                <i class="fa-brands fa-twitter"></i>
+            </div>
+        </footer>
+    <!-- ana sayfa dönmerk için -->
+    <button id="topBtn" onclick="goTop()">↑</button>
+
+    <!-- giriş Yapmak için -->
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span style="color: black;" class="close-btn" onclick="closeModal()">&times;</span>
+            <h3 style="font-size: 2rem;">Giriş Yap</h3>
+            <form>
+                <input class="input" type="text" placeholder="Kulancı Adı" required>
+                <input class="input" type="password" placeholder="Şifre" required>
+                <button type="submit" class="submit-btn">Giriş</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
